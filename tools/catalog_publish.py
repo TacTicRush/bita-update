@@ -560,7 +560,8 @@ def selected_frozen(gh, args, root, internal_key, attestation_key):
     return assets, approved, private, envelope
 
 
-def owner_action(gh, args, root, internal_key, owner_key, attestation_key):
+def owner_plan(gh, args, root, internal_key, owner_key, attestation_key):
+    """Read-only exact frozen release, Owner predecessor and reconstruction proof."""
     old_oid, old_blob, previous = read_current(gh, "owner", owner_key)
     if previous and args.sequence < previous["sequence"]:
         raise ValueError("Owner sequence cannot decrease")
@@ -609,6 +610,12 @@ def owner_action(gh, args, root, internal_key, owner_key, attestation_key):
         validate_pack(path, source)
         rebuilt.unlink()
     gh.binding(data, required=True)
+    return old_oid, old_blob, previous, repair, data, side
+
+
+def owner_action(gh, args, root, internal_key, owner_key, attestation_key):
+    old_oid, old_blob, previous, repair, data, side = owner_plan(
+        gh, args, root, internal_key, owner_key, attestation_key)
     if repair and previous != data:
         raise ValueError("Published Owner sequence has different authenticated data")
     if args.check_only:

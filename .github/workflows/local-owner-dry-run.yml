@@ -1,0 +1,22 @@
+name: BITA D.4 offline rehearsal
+on:
+  push:
+    branches: ['experiment/u1-d4-*']
+    paths: ['tools/**', 'tests/**', '.github/workflows/local-owner-dry-run.yml']
+permissions:
+  contents: read
+jobs:
+  contracts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Fetch and verify pinned xdelta3
+        run: bash tools/release_workflow/xdelta.sh "$RUNNER_TEMP/bita-xdelta"
+      - name: Test release preparation, strict D.2 and detached Owner publish using simulated GitHub only
+        run: |
+          env -u GH_TOKEN -u GITHUB_TOKEN -u BITA_MANIFEST_KEY_PEM \
+            BITA_TEST_XDELTA="$RUNNER_TEMP/bita-xdelta/encoder/xdelta3" \
+            python3 -m unittest discover -v -s tests
