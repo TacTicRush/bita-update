@@ -1,0 +1,237 @@
+﻿2026-12-07T18:52:47.3135843Z Current runner version: '2.338.2'
+2026-12-07T18:52:47.3161139Z ##[group]Runner Image Provisioner
+2026-12-07T18:52:47.3162084Z Hosted Compute Agent
+2026-12-07T18:52:47.3162781Z Version: 20261111.635
+2026-12-07T18:52:47.3163474Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-07T18:52:47.3164211Z Build Date: 2026-11-11T01:49:01Z
+2026-12-07T18:52:47.3164981Z Worker ID: {e52af3b0-44e0-4318-ba15-0475abe8f233}
+2026-12-07T18:52:47.3165737Z Region: westus
+2026-12-07T18:52:47.3166317Z Cloud: Azure
+2026-12-07T18:52:47.3166883Z ##[endgroup]
+2026-12-07T18:52:47.3168415Z ##[group]Operating System
+2026-12-07T18:52:47.3169174Z Ubuntu
+2026-12-07T18:52:47.3169745Z 24.04.5
+2026-12-07T18:52:47.3170461Z LTS
+2026-12-07T18:52:47.3171031Z ##[endgroup]
+2026-12-07T18:52:47.3171620Z ##[group]Runner Image
+2026-12-07T18:52:47.3172294Z Image: ubuntu-24.04
+2026-12-07T18:52:47.3172900Z Version: 20261129.29.1
+2026-12-07T18:52:47.3174236Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-07T18:52:47.3175801Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-07T18:52:47.3176808Z ##[endgroup]
+2026-12-07T18:52:47.3178044Z ##[group]GITHUB_TOKEN Permissions
+2026-12-07T18:52:47.3180223Z Contents: read
+2026-12-07T18:52:47.3181072Z Metadata: read
+2026-12-07T18:52:47.3182111Z ##[endgroup]
+2026-12-07T18:52:47.3184429Z Secret source: Actions
+2026-12-07T18:52:47.3185431Z Cache mode: write
+2026-12-07T18:52:47.3186153Z Prepare workflow directory
+2026-12-07T18:52:47.3527569Z Prepare all required actions
+2026-12-07T18:52:47.3600456Z Getting action download info
+2026-12-07T18:52:47.7447306Z Download action repository 'actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683' (SHA:11bd71901bbe5b1630ceea73d27597364c9af683)
+2026-12-07T18:52:48.0000223Z Complete job name: rehearsal
+2026-12-07T18:52:48.0970511Z ##[group]Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+2026-12-07T18:52:48.0971665Z with:
+2026-12-07T18:52:48.0972153Z   persist-credentials: false
+2026-12-07T18:52:48.0972700Z   repository: TacTicRush/bita-update
+2026-12-07T18:52:48.0976773Z   token: ***
+2026-12-07T18:52:48.0977228Z   ssh-strict: true
+2026-12-07T18:52:48.0977671Z   ssh-user: git
+2026-12-07T18:52:48.0978097Z   clean: true
+2026-12-07T18:52:48.0978554Z   sparse-checkout-cone-mode: true
+2026-12-07T18:52:48.0979137Z   fetch-depth: 1
+2026-12-07T18:52:48.0979588Z   fetch-tags: false
+2026-12-07T18:52:48.0980044Z   show-progress: true
+2026-12-07T18:52:48.0980672Z   lfs: false
+2026-12-07T18:52:48.0981099Z   submodules: false
+2026-12-07T18:52:48.0981559Z   set-safe-directory: true
+2026-12-07T18:52:48.0982328Z ##[endgroup]
+2026-12-07T18:52:48.3829491Z Syncing repository: TacTicRush/bita-update
+2026-12-07T18:52:48.3833097Z ##[group]Getting Git version info
+2026-12-07T18:52:48.3834695Z Working directory is '/home/runner/work/bita-update/bita-update'
+2026-12-07T18:52:48.3837886Z [command]/usr/bin/git version
+2026-12-07T18:52:48.3978190Z git version 2.56.1
+2026-12-07T18:52:48.4004376Z ##[endgroup]
+2026-12-07T18:52:48.4027496Z Temporarily overriding HOME='/home/runner/work/_temp/0c96fb09-42d4-4a02-94a0-5e51854f11a7' before making global git config changes
+2026-12-07T18:52:48.4030882Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-07T18:52:48.4042431Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/bita-update/bita-update
+2026-12-07T18:52:48.4123464Z Deleting the contents of '/home/runner/work/bita-update/bita-update'
+2026-12-07T18:52:48.4129076Z ##[group]Initializing the repository
+2026-12-07T18:52:48.4135259Z [command]/usr/bin/git init /home/runner/work/bita-update/bita-update
+2026-12-07T18:52:48.4329315Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-07T18:52:48.4332222Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-07T18:52:48.4334277Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-07T18:52:48.4336509Z hint: call:
+2026-12-07T18:52:48.4337596Z hint:
+2026-12-07T18:52:48.4342268Z hint: 	git config --global init.defaultBranch <name>
+2026-12-07T18:52:48.4343960Z hint:
+2026-12-07T18:52:48.4345497Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-07T18:52:48.4347406Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-07T18:52:48.4349153Z hint:
+2026-12-07T18:52:48.4350261Z hint: 	git branch -m <name>
+2026-12-07T18:52:48.4351641Z hint:
+2026-12-07T18:52:48.4353066Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-07T18:52:48.4355876Z Initialized empty Git repository in /home/runner/work/bita-update/bita-update/.git/
+2026-12-07T18:52:48.4360700Z [command]/usr/bin/git remote add origin https://github.com/TacTicRush/bita-update
+2026-12-07T18:52:48.4392015Z ##[endgroup]
+2026-12-07T18:52:48.4394096Z ##[group]Disabling automatic garbage collection
+2026-12-07T18:52:48.4397309Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-07T18:52:48.4446046Z ##[endgroup]
+2026-12-07T18:52:48.4447966Z ##[group]Setting up auth
+2026-12-07T18:52:48.4455579Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-07T18:52:48.4511264Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-07T18:52:48.4948071Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-07T18:52:48.4998520Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-07T18:52:48.5248079Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-07T18:52:48.5303985Z ##[endgroup]
+2026-12-07T18:52:48.5305394Z ##[group]Fetching the repository
+2026-12-07T18:52:48.5317920Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +42b52a600d62142f7b2ad0a9d024c275d8934722:refs/remotes/origin/experiment/u1-d2-release-only
+2026-12-07T18:52:48.9637686Z From https://github.com/TacTicRush/bita-update
+2026-12-07T18:52:48.9639462Z  * [new ref]         42b52a600d62142f7b2ad0a9d024c275d8934722 -> origin/experiment/u1-d2-release-only
+2026-12-07T18:52:48.9645002Z ##[endgroup]
+2026-12-07T18:52:48.9647371Z ##[group]Determining the checkout info
+2026-12-07T18:52:48.9650036Z ##[endgroup]
+2026-12-07T18:52:48.9652252Z [command]/usr/bin/git sparse-checkout disable
+2026-12-07T18:52:48.9721857Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-07T18:52:48.9763160Z ##[group]Checking out the ref
+2026-12-07T18:52:48.9766790Z [command]/usr/bin/git checkout --progress --force -B experiment/u1-d2-release-only refs/remotes/origin/experiment/u1-d2-release-only
+2026-12-07T18:52:48.9847576Z Switched to a new branch 'experiment/u1-d2-release-only'
+2026-12-07T18:52:48.9853452Z branch 'experiment/u1-d2-release-only' set up to track 'origin/experiment/u1-d2-release-only'.
+2026-12-07T18:52:48.9861274Z ##[endgroup]
+2026-12-07T18:52:48.9914422Z [command]/usr/bin/git log -1 --format=%H
+2026-12-07T18:52:48.9958450Z 42b52a600d62142f7b2ad0a9d024c275d8934722
+2026-12-07T18:52:48.9967321Z ##[group]Removing auth
+2026-12-07T18:52:48.9972010Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-07T18:52:49.0016464Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-07T18:52:49.0260164Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-07T18:52:49.0296535Z http.https://github.com/.extraheader
+2026-12-07T18:52:49.0305156Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-07T18:52:49.0348614Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-07T18:52:49.0583750Z ##[endgroup]
+2026-12-07T18:52:49.0855614Z ##[group]Run bash tools/release_workflow/xdelta.sh "$RUNNER_TEMP/bita-xdelta"
+2026-12-07T18:52:49.0858115Z [36;1mbash tools/release_workflow/xdelta.sh "$RUNNER_TEMP/bita-xdelta"[0m
+2026-12-07T18:52:49.0908459Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-07T18:52:49.0910076Z ##[endgroup]
+2026-12-07T18:52:49.1128544Z   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+2026-12-07T18:52:49.1132293Z                                  Dload  Upload   Total   Spent    Left  Speed
+2026-12-07T18:52:49.1133895Z 
+2026-12-07T18:52:49.3698559Z   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-12-07T18:52:49.3701957Z 100  916k    0  916k    0     0  3564k      0 --:--:-- --:--:-- --:--:-- 3579k
+2026-12-07T18:52:49.3753805Z source.tgz: OK
+2026-12-07T18:52:49.5710974Z -- The C compiler identification is GNU 13.3.0
+2026-12-07T18:52:49.6886644Z -- The CXX compiler identification is GNU 13.3.0
+2026-12-07T18:52:49.7037060Z -- Detecting C compiler ABI info
+2026-12-07T18:52:49.7968662Z -- Detecting C compiler ABI info - done
+2026-12-07T18:52:49.8147686Z -- Check for working C compiler: /usr/bin/cc - skipped
+2026-12-07T18:52:49.8153993Z -- Detecting C compile features
+2026-12-07T18:52:49.8162254Z -- Detecting C compile features - done
+2026-12-07T18:52:49.8293865Z -- Detecting CXX compiler ABI info
+2026-12-07T18:52:49.8955408Z -- Detecting CXX compiler ABI info - done
+2026-12-07T18:52:49.9138963Z -- Check for working CXX compiler: /usr/bin/c++ - skipped
+2026-12-07T18:52:49.9143022Z -- Detecting CXX compile features
+2026-12-07T18:52:49.9151350Z -- Detecting CXX compile features - done
+2026-12-07T18:52:49.9683132Z -- Looking for sys/types.h
+2026-12-07T18:52:50.0387749Z -- Looking for sys/types.h - found
+2026-12-07T18:52:50.0390629Z -- Looking for stdint.h
+2026-12-07T18:52:50.0957357Z -- Looking for stdint.h - found
+2026-12-07T18:52:50.0959405Z -- Looking for stddef.h
+2026-12-07T18:52:50.1505748Z -- Looking for stddef.h - found
+2026-12-07T18:52:50.1507340Z -- Check size of size_t
+2026-12-07T18:52:50.2152780Z -- Check size of size_t - done
+2026-12-07T18:52:50.2156381Z -- Check size of unsigned int
+2026-12-07T18:52:50.2821092Z -- Check size of unsigned int - done
+2026-12-07T18:52:50.2826374Z -- Check size of unsigned long
+2026-12-07T18:52:50.3483878Z -- Check size of unsigned long - done
+2026-12-07T18:52:50.3488338Z -- Check size of unsigned long long
+2026-12-07T18:52:50.4137313Z -- Check size of unsigned long long - done
+2026-12-07T18:52:50.4138461Z -- xdelta3: liblzma secondary compression: OFF
+2026-12-07T18:52:50.4140718Z -- Performing Test XD3_UNALIGNED_ACCESS_OK
+2026-12-07T18:52:50.4766926Z -- Performing Test XD3_UNALIGNED_ACCESS_OK - Success
+2026-12-07T18:52:50.5027615Z -- xdelta3: armor mode disabled
+2026-12-07T18:52:50.5317137Z -- Configuring done (1.1s)
+2026-12-07T18:52:50.5806051Z -- Generating done (0.0s)
+2026-12-07T18:52:50.5810475Z -- Build files have been written to: /home/runner/work/_temp/bita-xdelta/encoder
+2026-12-07T18:52:50.6622671Z [ 50%] Building C object CMakeFiles/xdelta3.dir/xdelta3.c.o
+2026-12-07T18:52:54.4593199Z [100%] Linking C executable xdelta3
+2026-12-07T18:52:54.4880692Z [100%] Built target xdelta3
+2026-12-07T18:52:54.4968982Z ##[group]Run env -u GH_TOKEN -u GITHUB_TOKEN -u BITA_MANIFEST_KEY_PEM \
+2026-12-07T18:52:54.4969612Z [36;1menv -u GH_TOKEN -u GITHUB_TOKEN -u BITA_MANIFEST_KEY_PEM \[0m
+2026-12-07T18:52:54.4970200Z [36;1m  BITA_TEST_XDELTA="$RUNNER_TEMP/bita-xdelta/encoder/xdelta3" \[0m
+2026-12-07T18:52:54.4971031Z [36;1m  python3 -m unittest discover -v -s tests[0m
+2026-12-07T18:52:54.5015327Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-07T18:52:54.5016077Z ##[endgroup]
+2026-12-07T18:52:57.3169869Z test_apk_exact_attested_when_baseline (test_build_attestation.TestSourceAttestation.test_apk_exact_attested_when_baseline) ... ok
+2026-12-07T18:52:57.3421688Z test_build_note_size_and_bounds (test_build_attestation.TestSourceAttestation.test_build_note_size_and_bounds) ... ok
+2026-12-07T18:52:57.4152090Z test_exact_pck_three_fields_no_source (test_build_attestation.TestSourceAttestation.test_exact_pck_three_fields_no_source) ... ok
+2026-12-07T18:52:57.4689126Z test_invalid_key_reuse_even_same_encoding (test_build_attestation.TestSourceAttestation.test_invalid_key_reuse_even_same_encoding) ... ok
+2026-12-07T18:52:57.4953397Z test_never_attest_apk_without_baseline_mode (test_build_attestation.TestSourceAttestation.test_never_attest_apk_without_baseline_mode) ... ok
+2026-12-07T18:52:57.5370910Z test_no_pck_byte_change_after_receipt (test_build_attestation.TestSourceAttestation.test_no_pck_byte_change_after_receipt) ... ok
+2026-12-07T18:52:57.5767407Z test_not_overwriting_bundle (test_build_attestation.TestSourceAttestation.test_not_overwriting_bundle) ... ok
+2026-12-07T18:52:57.6251296Z test_real_private_tree_and_build_id_mismatch (test_build_attestation.TestSourceAttestation.test_real_private_tree_and_build_id_mismatch) ... ok
+2026-12-07T18:52:57.6649065Z test_reject_duplicate_receipt_fields (test_build_attestation.TestSourceAttestation.test_reject_duplicate_receipt_fields) ... ok
+2026-12-07T18:52:57.7045644Z test_symlink_refused (test_build_attestation.TestSourceAttestation.test_symlink_refused) ... ok
+2026-12-07T18:52:57.7297312Z test_unapproved_ref (test_build_attestation.TestSourceAttestation.test_unapproved_ref) ... ok
+2026-12-07T18:52:57.7562918Z test_wrong_git_revision (test_build_attestation.TestSourceAttestation.test_wrong_git_revision) ... ok
+2026-12-07T18:52:59.6291142Z test_build_id_and_previous_pin_cannot_be_reused (test_catalog_publish.TestCatalog.test_build_id_and_previous_pin_cannot_be_reused) ... ok
+2026-12-07T18:52:59.6795009Z test_nofreeze_proof_does_not_update_channel (test_catalog_publish.TestCatalog.test_nofreeze_proof_does_not_update_channel) ... ok
+2026-12-07T18:52:59.7298855Z test_post_upload_inventory_rechecked_before_freeze (test_catalog_publish.TestCatalog.test_post_upload_inventory_rechecked_before_freeze) ... ok
+2026-12-07T18:52:59.7677190Z test_preflight_has_no_signer_or_mutations (test_catalog_publish.TestCatalog.test_preflight_has_no_signer_or_mutations) ... ok
+2026-12-07T18:52:59.8441464Z test_private_stage_matches_public_check_only (test_catalog_publish.TestCatalog.test_private_stage_matches_public_check_only) ... ok
+2026-12-07T18:52:59.8663224Z test_protected_binding_preflight (test_catalog_publish.TestCatalog.test_protected_binding_preflight) ... ok
+2026-12-07T18:53:00.4408039Z test_real_xdelta_with_offline_A_B_C_and_crash_repair (test_catalog_publish.TestCatalog.test_real_xdelta_with_offline_A_B_C_and_crash_repair) ... ok
+2026-12-07T18:53:00.5016974Z test_rejects_relabel_and_wrong_pck (test_catalog_publish.TestCatalog.test_rejects_relabel_and_wrong_pck) ... ok
+2026-12-07T18:53:00.5352550Z test_rejects_unapproved_asset_before_mutation (test_catalog_publish.TestCatalog.test_rejects_unapproved_asset_before_mutation) ... ok
+2026-12-07T18:53:00.6021250Z test_rejects_wrong_private_signature (test_catalog_publish.TestCatalog.test_rejects_wrong_private_signature) ... 4067ACC9E67F0000:error:0200008A:rsa routines:RSA_padding_check_PKCS1_type_1:invalid padding:../crypto/rsa/rsa_pk1.c:79:
+2026-12-07T18:53:00.6024198Z 4067ACC9E67F0000:error:02000072:rsa routines:rsa_ossl_public_decrypt:padding check failed:../crypto/rsa/rsa_ossl.c:697:
+2026-12-07T18:53:00.6025883Z 4067ACC9E67F0000:error:1C880004:Provider routines:rsa_verify:RSA lib:../providers/implementations/signature/rsa_sig.c:774:
+2026-12-07T18:53:00.6047068Z ok
+2026-12-07T18:53:00.6275328Z test_requires_distinct_keys (test_catalog_publish.TestCatalog.test_requires_distinct_keys) ... ok
+2026-12-07T18:53:00.6286990Z test_build_id_binding_requires_proven_empty_bypass (test_catalog_publish.TestRulesetReadback.test_build_id_binding_requires_proven_empty_bypass) ... ok
+2026-12-07T18:53:00.6289628Z test_admin_bypass_enabled_denied (test_release_workflow.WorkflowGateTests.test_admin_bypass_enabled_denied) ... ok
+2026-12-07T18:53:00.6294450Z test_check_only_cannot_receive_signing_key_and_requires_explicit_activation (test_release_workflow.WorkflowGateTests.test_check_only_cannot_receive_signing_key_and_requires_explicit_activation) ... ok
+2026-12-07T18:53:00.6296639Z test_exact_policies_and_approval (test_release_workflow.WorkflowGateTests.test_exact_policies_and_approval) ... ok
+2026-12-07T18:53:00.6304893Z test_generic_approval_comment_or_wrong_identity_or_environment_denied (test_release_workflow.WorkflowGateTests.test_generic_approval_comment_or_wrong_identity_or_environment_denied) ... ok
+2026-12-07T18:53:00.6307010Z test_incomplete_effective_branch_protections_denied (test_release_workflow.WorkflowGateTests.test_incomplete_effective_branch_protections_denied) ... ok
+2026-12-07T18:53:00.6308540Z test_installation_permissions_are_catalog_only (test_release_workflow.WorkflowGateTests.test_installation_permissions_are_catalog_only) ... ok
+2026-12-07T18:53:00.6311509Z test_missing_duplicate_or_malformed_public_trust_pins_denied (test_release_workflow.WorkflowGateTests.test_missing_duplicate_or_malformed_public_trust_pins_denied) ... ok
+2026-12-07T18:53:00.6314080Z test_nonreviewed_admin_skip_denied_even_if_ui_toggle_is_not_returned (test_release_workflow.WorkflowGateTests.test_nonreviewed_admin_skip_denied_even_if_ui_toggle_is_not_returned) ... ok
+2026-12-07T18:53:00.6317062Z test_other_repository_branch_event_and_retry_denied (test_release_workflow.WorkflowGateTests.test_other_repository_branch_event_and_retry_denied) ... ok
+2026-12-07T18:53:00.6319351Z test_reviewer_must_not_own_catalog_dispatch_or_retry (test_release_workflow.WorkflowGateTests.test_reviewer_must_not_own_catalog_dispatch_or_retry) ... ok
+2026-12-07T18:53:00.6321451Z test_same_name_tag_is_not_branch_protection (test_release_workflow.WorkflowGateTests.test_same_name_tag_is_not_branch_protection) ... ok
+2026-12-07T18:53:00.6323768Z test_special_tag_and_noncanonical_ordinal_denied (test_release_workflow.WorkflowGateTests.test_special_tag_and_noncanonical_ordinal_denied) ... ok
+2026-12-07T18:53:00.6334622Z test_tuple_digest_changes_on_any_approved_fact_or_execution_pin (test_release_workflow.WorkflowGateTests.test_tuple_digest_changes_on_any_approved_fact_or_execution_pin) ... ok
+2026-12-07T18:53:00.6339732Z test_user_change_log_is_passed_as_single_data_argument (test_release_workflow.WorkflowGateTests.test_user_change_log_is_passed_as_single_data_argument) ... ok
+2026-12-07T18:53:00.6341683Z test_wrong_rule_or_wildcard_denied (test_release_workflow.WorkflowGateTests.test_wrong_rule_or_wildcard_denied) ... ok
+2026-12-07T18:53:00.6343362Z test_empty_or_unavailable_cannot_be_marked_verified (test_setup_plan.TestSetup.test_empty_or_unavailable_cannot_be_marked_verified) ... ok
+2026-12-07T18:53:00.6358783Z INTERNAL_PUBLISHED sequence=1 pck_sha256=33f548c8278250f372c9526658c6d5eb21087afb96b499e66bdbc5dede8817d3
+2026-12-07T18:53:00.6359594Z METADATA_ONLY tuple/trust/ruleset verified; release bytes not checked
+2026-12-07T18:53:00.6360145Z INTERNAL_CHECK_ONLY exact private attestation/draft/base/roundtrips verified; no publication
+2026-12-07T18:53:00.6361033Z INTERNAL_CHECK_ONLY exact private attestation/draft/base/roundtrips verified; no publication
+2026-12-07T18:53:00.6361938Z INTERNAL_PUBLISHED sequence=1 pck_sha256=33f548c8278250f372c9526658c6d5eb21087afb96b499e66bdbc5dede8817d3
+2026-12-07T18:53:00.6362576Z OWNER_CHECK_ONLY exact immutable build/base/roundtrips verified; no publication
+2026-12-07T18:53:00.6363200Z OWNER_PUBLISHED sequence=1 pck_sha256=33f548c8278250f372c9526658c6d5eb21087afb96b499e66bdbc5dede8817d3
+2026-12-07T18:53:00.6363891Z INTERNAL_PUBLISHED sequence=2 pck_sha256=f3f83930d0123b04dfbea70664cc2a14c9dec87e74e476f6030619581c855ad5
+2026-12-07T18:53:00.6364575Z OWNER_CONFIRMED sequence=2 pck_sha256=f3f83930d0123b04dfbea70664cc2a14c9dec87e74e476f6030619581c855ad5
+2026-12-07T18:53:00.6365573Z INTERNAL_PUBLISHED sequence=3 pck_sha256=99c7d1bbb2a9c912a8d8c5b807d62539271ad0e6997427d786e6a304271695c0
+2026-12-07T18:53:00.6366324Z OWNER_PUBLISHED sequence=3 pck_sha256=99c7d1bbb2a9c912a8d8c5b807d62539271ad0e6997427d786e6a304271695c0
+2026-12-07T18:53:00.6371665Z test_exact_five_local_templates_and_protected_names (test_setup_plan.TestSetup.test_exact_five_local_templates_and_protected_names) ... ok
+2026-12-07T18:53:00.6372669Z test_reject_owner_as_independent (test_setup_plan.TestSetup.test_reject_owner_as_independent) ... ok
+2026-12-07T18:53:00.6373361Z test_reject_same_publishing_identity (test_setup_plan.TestSetup.test_reject_same_publishing_identity) ... ok
+2026-12-07T18:53:00.6374111Z test_reports_two_protected_review_surfaces (test_setup_plan.TestSetup.test_reports_two_protected_review_surfaces) ... ok
+2026-12-07T18:53:00.6374561Z 
+2026-12-07T18:53:00.6374711Z ----------------------------------------------------------------------
+2026-12-07T18:53:00.6375041Z Ran 44 tests in 5.999s
+2026-12-07T18:53:00.6375174Z 
+2026-12-07T18:53:00.6375250Z OK
+2026-12-07T18:53:00.6711520Z Post job cleanup.
+2026-12-07T18:53:00.7621223Z [command]/usr/bin/git version
+2026-12-07T18:53:00.7667335Z git version 2.56.1
+2026-12-07T18:53:00.7712532Z Temporarily overriding HOME='/home/runner/work/_temp/ab94ce9b-c092-400a-9490-36b932c809e9' before making global git config changes
+2026-12-07T18:53:00.7714029Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-07T18:53:00.7718488Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/bita-update/bita-update
+2026-12-07T18:53:00.7762112Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-07T18:53:00.7800249Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-07T18:53:00.8123305Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-07T18:53:00.8173496Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-07T18:53:00.8676607Z Cleaning up orphan processes
+2026-12-07T18:53:00.9097915Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

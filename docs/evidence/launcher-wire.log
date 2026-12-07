@@ -1,0 +1,13 @@
+INTERNAL_PUBLISHED sequence=1 pck_sha256=33f548c8278250f372c9526658c6d5eb21087afb96b499e66bdbc5dede8817d3
+OWNER_PUBLISHED sequence=1 pck_sha256=33f548c8278250f372c9526658c6d5eb21087afb96b499e66bdbc5dede8817d3
+INTERNAL_PUBLISHED sequence=2 pck_sha256=f49f29d344ddd3a34bcb06c90f4558d65a24eeccebdbac944ea899009784804b
+OWNER_PUBLISHED sequence=2 pck_sha256=f49f29d344ddd3a34bcb06c90f4558d65a24eeccebdbac944ea899009784804b
+All publication lines above are from a mock catalog, not GitHub.
+----------
+1. WARNING in $WORKSPACE/u1-d0/legacy/UpdateManifest.java (at line 141)
+	static final class IncompatibleUpdate extends IOException {
+	                   ^^^^^^^^^^^^^^^^^^
+The serializable class IncompatibleUpdate does not declare a static final serialVersionUID field of type long
+----------
+1 problem (1 warning)
+BITA_D2_LEGACY_WIRE 2/2: unchanged C.1 Java full and delta readers accepted actual D.2 signed mock outputs

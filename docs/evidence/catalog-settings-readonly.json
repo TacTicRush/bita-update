@@ -1,0 +1,32 @@
+{
+  "repository": "TacTicRush/bita-update",
+  "read_only": true,
+  "observed": {
+    "main_branch_protected": false,
+    "build_id_tag_ruleset": false,
+    "main_no_rewrite_or_delete": false,
+    "main_review_requires_approver": false,
+    "bita-internal": {
+      "independent_exact_reviewer": false,
+      "main_only": false,
+      "admin_bypass_reports_true": false,
+      "admin_bypass_ui_check_required": true
+    },
+    "bita-owner": {
+      "independent_exact_reviewer": false,
+      "main_only": false,
+      "admin_bypass_reports_true": false,
+      "admin_bypass_ui_check_required": true
+    },
+    "frozen_release_readback_examples": [],
+    "immutable_configuration_ui_check_required": true
+  },
+  "unreadable": {
+    "/branches/main": "<urlopen error timed out>",
+    "/environments/bita-internal": "HTTP Error 404: Not Found",
+    "/environments/bita-internal/deployment-branch-policies": "HTTP Error 404: Not Found",
+    "/environments/bita-owner": "HTTP Error 404: Not Found",
+    "/environments/bita-owner/deployment-branch-policies": "HTTP Error 404: Not Found"
+  },
+  "note": "Check admin-bypass switch, exact App permissions and immutable setting in UI. This snapshot never authorizes publishing."
+}

@@ -1,0 +1,7 @@
+PASS real APK v2, stored exact A: SHA-256=0e8603226bd9bfdeb5636cd5eb7008139a92bfed612badb6baaccc1920e572b3 bytes=200004
+PASS real APK with wrong pinned certificate
+PASS real APK with different authoritative PCK SHA
+PASS real APK with different authoritative APK SHA
+PASS validly signed Internal APK cannot be Owner A
+PASS compressed signed APK cannot register a seekable baseline
+BITA_EMBEDDED_APK_REAL 6/6
