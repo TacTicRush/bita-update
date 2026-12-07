@@ -1,0 +1,279 @@
+﻿2026-12-07T19:06:04.5555969Z Current runner version: '2.338.2'
+2026-12-07T19:06:04.5576878Z ##[group]Runner Image Provisioner
+2026-12-07T19:06:04.5577488Z Hosted Compute Agent
+2026-12-07T19:06:04.5577845Z Version: 20261111.635
+2026-12-07T19:06:04.5578290Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-07T19:06:04.5578744Z Build Date: 2026-11-11T01:49:01Z
+2026-12-07T19:06:04.5579227Z Worker ID: {b05d1129-d7e1-4728-b1d7-f1746c6c2a82}
+2026-12-07T19:06:04.5579713Z Region: centralus
+2026-12-07T19:06:04.5580053Z Cloud: Azure
+2026-12-07T19:06:04.5580468Z ##[endgroup]
+2026-12-07T19:06:04.5581310Z ##[group]Operating System
+2026-12-07T19:06:04.5581880Z Ubuntu
+2026-12-07T19:06:04.5582226Z 24.04.5
+2026-12-07T19:06:04.5582553Z LTS
+2026-12-07T19:06:04.5582915Z ##[endgroup]
+2026-12-07T19:06:04.5583266Z ##[group]Runner Image
+2026-12-07T19:06:04.5583728Z Image: ubuntu-24.04
+2026-12-07T19:06:04.5584102Z Version: 20261129.29.1
+2026-12-07T19:06:04.5584924Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-07T19:06:04.5585905Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-07T19:06:04.5586561Z ##[endgroup]
+2026-12-07T19:06:04.5587250Z ##[group]GITHUB_TOKEN Permissions
+2026-12-07T19:06:04.5588789Z Contents: read
+2026-12-07T19:06:04.5589168Z Metadata: read
+2026-12-07T19:06:04.5589551Z ##[endgroup]
+2026-12-07T19:06:04.5592287Z Secret source: Actions
+2026-12-07T19:06:04.5592891Z Cache mode: write
+2026-12-07T19:06:04.5593395Z Prepare workflow directory
+2026-12-07T19:06:04.5840569Z Prepare all required actions
+2026-12-07T19:06:04.5893960Z Getting action download info
+2026-12-07T19:06:04.8381513Z Download action repository 'actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683' (SHA:11bd71901bbe5b1630ceea73d27597364c9af683)
+2026-12-07T19:06:04.9987042Z Complete job name: contracts
+2026-12-07T19:06:05.0669588Z ##[group]Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+2026-12-07T19:06:05.0670146Z with:
+2026-12-07T19:06:05.0670437Z   persist-credentials: false
+2026-12-07T19:06:05.0670746Z   repository: TacTicRush/bita-update
+2026-12-07T19:06:05.0673170Z   token: ***
+2026-12-07T19:06:05.0673426Z   ssh-strict: true
+2026-12-07T19:06:05.0673684Z   ssh-user: git
+2026-12-07T19:06:05.0673935Z   clean: true
+2026-12-07T19:06:05.0674193Z   sparse-checkout-cone-mode: true
+2026-12-07T19:06:05.0674497Z   fetch-depth: 1
+2026-12-07T19:06:05.0674749Z   fetch-tags: false
+2026-12-07T19:06:05.0675015Z   show-progress: true
+2026-12-07T19:06:05.0675277Z   lfs: false
+2026-12-07T19:06:05.0675523Z   submodules: false
+2026-12-07T19:06:05.0675786Z   set-safe-directory: true
+2026-12-07T19:06:05.0676161Z ##[endgroup]
+2026-12-07T19:06:05.3133181Z Syncing repository: TacTicRush/bita-update
+2026-12-07T19:06:05.3135326Z ##[group]Getting Git version info
+2026-12-07T19:06:05.3136248Z Working directory is '/home/runner/work/bita-update/bita-update'
+2026-12-07T19:06:05.3137444Z [command]/usr/bin/git version
+2026-12-07T19:06:05.3217553Z git version 2.56.1
+2026-12-07T19:06:05.3233245Z ##[endgroup]
+2026-12-07T19:06:05.3250612Z Temporarily overriding HOME='/home/runner/work/_temp/449f4820-28c6-47f3-bc9a-160c1bf3b2cf' before making global git config changes
+2026-12-07T19:06:05.3252224Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-07T19:06:05.3253732Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/bita-update/bita-update
+2026-12-07T19:06:05.3306922Z Deleting the contents of '/home/runner/work/bita-update/bita-update'
+2026-12-07T19:06:05.3309346Z ##[group]Initializing the repository
+2026-12-07T19:06:05.3314349Z [command]/usr/bin/git init /home/runner/work/bita-update/bita-update
+2026-12-07T19:06:05.3430394Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-07T19:06:05.3431940Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-07T19:06:05.3432919Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-07T19:06:05.3433898Z hint: call:
+2026-12-07T19:06:05.3434280Z hint:
+2026-12-07T19:06:05.3434792Z hint: 	git config --global init.defaultBranch <name>
+2026-12-07T19:06:05.3435400Z hint:
+2026-12-07T19:06:05.3435928Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-07T19:06:05.3436840Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-07T19:06:05.3453091Z hint:
+2026-12-07T19:06:05.3454039Z hint: 	git branch -m <name>
+2026-12-07T19:06:05.3454577Z hint:
+2026-12-07T19:06:05.3455092Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-07T19:06:05.3455940Z Initialized empty Git repository in /home/runner/work/bita-update/bita-update/.git/
+2026-12-07T19:06:05.3457940Z [command]/usr/bin/git remote add origin https://github.com/TacTicRush/bita-update
+2026-12-07T19:06:05.3511650Z ##[endgroup]
+2026-12-07T19:06:05.3512636Z ##[group]Disabling automatic garbage collection
+2026-12-07T19:06:05.3516114Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-07T19:06:05.3553317Z ##[endgroup]
+2026-12-07T19:06:05.3554142Z ##[group]Setting up auth
+2026-12-07T19:06:05.3560039Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-07T19:06:05.3600084Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-07T19:06:05.3964873Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-07T19:06:05.4004224Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-07T19:06:05.4209452Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-07T19:06:05.4257207Z ##[endgroup]
+2026-12-07T19:06:05.4257898Z ##[group]Fetching the repository
+2026-12-07T19:06:05.4267724Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +ba1ec80ed1d4f9e2e780904dcfa96a2ac82b57f9:refs/remotes/origin/experiment/u1-d4-android-probe
+2026-12-07T19:06:05.7764424Z From https://github.com/TacTicRush/bita-update
+2026-12-07T19:06:05.7766239Z  * [new ref]         ba1ec80ed1d4f9e2e780904dcfa96a2ac82b57f9 -> origin/experiment/u1-d4-android-probe
+2026-12-07T19:06:05.7769861Z ##[endgroup]
+2026-12-07T19:06:05.7771104Z ##[group]Determining the checkout info
+2026-12-07T19:06:05.7772566Z ##[endgroup]
+2026-12-07T19:06:05.7774416Z [command]/usr/bin/git sparse-checkout disable
+2026-12-07T19:06:05.7841779Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-07T19:06:05.7886101Z ##[group]Checking out the ref
+2026-12-07T19:06:05.7888580Z [command]/usr/bin/git checkout --progress --force -B experiment/u1-d4-android-probe refs/remotes/origin/experiment/u1-d4-android-probe
+2026-12-07T19:06:05.7973292Z Switched to a new branch 'experiment/u1-d4-android-probe'
+2026-12-07T19:06:05.7978790Z branch 'experiment/u1-d4-android-probe' set up to track 'origin/experiment/u1-d4-android-probe'.
+2026-12-07T19:06:05.7984304Z ##[endgroup]
+2026-12-07T19:06:05.8035232Z [command]/usr/bin/git log -1 --format=%H
+2026-12-07T19:06:05.8089051Z ba1ec80ed1d4f9e2e780904dcfa96a2ac82b57f9
+2026-12-07T19:06:05.8099300Z ##[group]Removing auth
+2026-12-07T19:06:05.8101530Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-07T19:06:05.8140260Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-07T19:06:05.8348149Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-07T19:06:05.8382775Z http.https://github.com/.extraheader
+2026-12-07T19:06:05.8390945Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-07T19:06:05.8436318Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-07T19:06:05.8635974Z ##[endgroup]
+2026-12-07T19:06:05.8843537Z ##[group]Run bash tools/release_workflow/xdelta.sh "$RUNNER_TEMP/bita-xdelta"
+2026-12-07T19:06:05.8845045Z [36;1mbash tools/release_workflow/xdelta.sh "$RUNNER_TEMP/bita-xdelta"[0m
+2026-12-07T19:06:05.8884856Z shell: /usr/bin/bash -e {0}
+2026-12-07T19:06:05.8885569Z ##[endgroup]
+2026-12-07T19:06:05.9068634Z   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+2026-12-07T19:06:05.9070282Z                                  Dload  Upload   Total   Spent    Left  Speed
+2026-12-07T19:06:05.9071240Z 
+2026-12-07T19:06:06.1828257Z   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-12-07T19:06:06.1830339Z 100  916k    0  916k    0     0  3321k      0 --:--:-- --:--:-- --:--:-- 3332k
+2026-12-07T19:06:06.1879809Z source.tgz: OK
+2026-12-07T19:06:06.3562494Z -- The C compiler identification is GNU 13.3.0
+2026-12-07T19:06:06.4574406Z -- The CXX compiler identification is GNU 13.3.0
+2026-12-07T19:06:06.4689998Z -- Detecting C compiler ABI info
+2026-12-07T19:06:06.5300958Z -- Detecting C compiler ABI info - done
+2026-12-07T19:06:06.5409109Z -- Check for working C compiler: /usr/bin/cc - skipped
+2026-12-07T19:06:06.5414673Z -- Detecting C compile features
+2026-12-07T19:06:06.5419792Z -- Detecting C compile features - done
+2026-12-07T19:06:06.5521790Z -- Detecting CXX compiler ABI info
+2026-12-07T19:06:06.6015938Z -- Detecting CXX compiler ABI info - done
+2026-12-07T19:06:06.6129744Z -- Check for working CXX compiler: /usr/bin/c++ - skipped
+2026-12-07T19:06:06.6131242Z -- Detecting CXX compile features
+2026-12-07T19:06:06.6135681Z -- Detecting CXX compile features - done
+2026-12-07T19:06:06.6206673Z -- Looking for sys/types.h
+2026-12-07T19:06:06.6792551Z -- Looking for sys/types.h - found
+2026-12-07T19:06:06.6793493Z -- Looking for stdint.h
+2026-12-07T19:06:06.7841886Z -- Looking for stdint.h - found
+2026-12-07T19:06:06.7842773Z -- Looking for stddef.h
+2026-12-07T19:06:06.8278387Z -- Looking for stddef.h - found
+2026-12-07T19:06:06.8278878Z -- Check size of size_t
+2026-12-07T19:06:06.9288321Z -- Check size of size_t - done
+2026-12-07T19:06:06.9289665Z -- Check size of unsigned int
+2026-12-07T19:06:06.9769826Z -- Check size of unsigned int - done
+2026-12-07T19:06:06.9771560Z -- Check size of unsigned long
+2026-12-07T19:06:07.0240814Z -- Check size of unsigned long - done
+2026-12-07T19:06:07.0242271Z -- Check size of unsigned long long
+2026-12-07T19:06:07.0807879Z -- Check size of unsigned long long - done
+2026-12-07T19:06:07.0808302Z -- xdelta3: liblzma secondary compression: OFF
+2026-12-07T19:06:07.0808616Z -- Performing Test XD3_UNALIGNED_ACCESS_OK
+2026-12-07T19:06:07.1281933Z -- Performing Test XD3_UNALIGNED_ACCESS_OK - Success
+2026-12-07T19:06:07.1304222Z -- xdelta3: armor mode disabled
+2026-12-07T19:06:07.1354288Z -- Configuring done (0.9s)
+2026-12-07T19:06:07.1410967Z -- Generating done (0.0s)
+2026-12-07T19:06:07.1413911Z -- Build files have been written to: /home/runner/work/_temp/bita-xdelta/encoder
+2026-12-07T19:06:07.1624656Z [ 50%] Building C object CMakeFiles/xdelta3.dir/xdelta3.c.o
+2026-12-07T19:06:09.8710462Z [100%] Linking C executable xdelta3
+2026-12-07T19:06:09.8934935Z [100%] Built target xdelta3
+2026-12-07T19:06:09.9104824Z ##[group]Run env -u GH_TOKEN -u GITHUB_TOKEN -u BITA_MANIFEST_KEY_PEM \
+2026-12-07T19:06:09.9105185Z [36;1menv -u GH_TOKEN -u GITHUB_TOKEN -u BITA_MANIFEST_KEY_PEM \[0m
+2026-12-07T19:06:09.9105430Z [36;1m  BITA_TEST_XDELTA="$RUNNER_TEMP/bita-xdelta/encoder/xdelta3" \[0m
+2026-12-07T19:06:09.9105658Z [36;1m  python3 -m unittest discover -v -s tests[0m
+2026-12-07T19:06:09.9142960Z shell: /usr/bin/bash -e {0}
+2026-12-07T19:06:09.9143109Z ##[endgroup]
+2026-12-07T19:06:11.3961834Z test_apk_exact_attested_when_baseline (test_build_attestation.TestSourceAttestation.test_apk_exact_attested_when_baseline) ... ok
+2026-12-07T19:06:11.4180263Z test_build_note_size_and_bounds (test_build_attestation.TestSourceAttestation.test_build_note_size_and_bounds) ... ok
+2026-12-07T19:06:11.4798850Z test_exact_pck_three_fields_no_source (test_build_attestation.TestSourceAttestation.test_exact_pck_three_fields_no_source) ... ok
+2026-12-07T19:06:11.5275639Z test_invalid_key_reuse_even_same_encoding (test_build_attestation.TestSourceAttestation.test_invalid_key_reuse_even_same_encoding) ... ok
+2026-12-07T19:06:11.5510813Z test_never_attest_apk_without_baseline_mode (test_build_attestation.TestSourceAttestation.test_never_attest_apk_without_baseline_mode) ... ok
+2026-12-07T19:06:11.5866376Z test_no_pck_byte_change_after_receipt (test_build_attestation.TestSourceAttestation.test_no_pck_byte_change_after_receipt) ... ok
+2026-12-07T19:06:11.6190517Z test_not_overwriting_bundle (test_build_attestation.TestSourceAttestation.test_not_overwriting_bundle) ... ok
+2026-12-07T19:06:11.6584462Z test_real_private_tree_and_build_id_mismatch (test_build_attestation.TestSourceAttestation.test_real_private_tree_and_build_id_mismatch) ... ok
+2026-12-07T19:06:11.7043397Z test_reject_duplicate_receipt_fields (test_build_attestation.TestSourceAttestation.test_reject_duplicate_receipt_fields) ... ok
+2026-12-07T19:06:11.7394200Z test_symlink_refused (test_build_attestation.TestSourceAttestation.test_symlink_refused) ... ok
+2026-12-07T19:06:11.7607679Z test_unapproved_ref (test_build_attestation.TestSourceAttestation.test_unapproved_ref) ... ok
+2026-12-07T19:06:11.7959259Z test_wrong_git_revision (test_build_attestation.TestSourceAttestation.test_wrong_git_revision) ... ok
+2026-12-07T19:06:13.1247749Z test_build_id_and_previous_pin_cannot_be_reused (test_catalog_publish.TestCatalog.test_build_id_and_previous_pin_cannot_be_reused) ... ok
+2026-12-07T19:06:13.1618270Z test_nofreeze_proof_does_not_update_channel (test_catalog_publish.TestCatalog.test_nofreeze_proof_does_not_update_channel) ... ok
+2026-12-07T19:06:13.2006771Z test_post_upload_inventory_rechecked_before_freeze (test_catalog_publish.TestCatalog.test_post_upload_inventory_rechecked_before_freeze) ... ok
+2026-12-07T19:06:13.2331359Z test_preflight_has_no_signer_or_mutations (test_catalog_publish.TestCatalog.test_preflight_has_no_signer_or_mutations) ... ok
+2026-12-07T19:06:13.2955389Z test_private_stage_matches_public_check_only (test_catalog_publish.TestCatalog.test_private_stage_matches_public_check_only) ... ok
+2026-12-07T19:06:13.3141044Z test_protected_binding_preflight (test_catalog_publish.TestCatalog.test_protected_binding_preflight) ... ok
+2026-12-07T19:06:13.7647477Z test_real_xdelta_with_offline_A_B_C_and_crash_repair (test_catalog_publish.TestCatalog.test_real_xdelta_with_offline_A_B_C_and_crash_repair) ... ok
+2026-12-07T19:06:13.8145574Z test_rejects_relabel_and_wrong_pck (test_catalog_publish.TestCatalog.test_rejects_relabel_and_wrong_pck) ... ok
+2026-12-07T19:06:13.8381809Z test_rejects_unapproved_asset_before_mutation (test_catalog_publish.TestCatalog.test_rejects_unapproved_asset_before_mutation) ... ok
+2026-12-07T19:06:13.8867458Z test_rejects_wrong_private_signature (test_catalog_publish.TestCatalog.test_rejects_wrong_private_signature) ... 40E77D66E17F0000:error:0200008A:rsa routines:RSA_padding_check_PKCS1_type_1:invalid padding:../crypto/rsa/rsa_pk1.c:79:
+2026-12-07T19:06:13.8868589Z 40E77D66E17F0000:error:02000072:rsa routines:rsa_ossl_public_decrypt:padding check failed:../crypto/rsa/rsa_ossl.c:697:
+2026-12-07T19:06:13.8869025Z 40E77D66E17F0000:error:1C880004:Provider routines:rsa_verify:RSA lib:../providers/implementations/signature/rsa_sig.c:774:
+2026-12-07T19:06:13.8888919Z ok
+2026-12-07T19:06:13.9079097Z test_requires_distinct_keys (test_catalog_publish.TestCatalog.test_requires_distinct_keys) ... ok
+2026-12-07T19:06:13.9086661Z test_build_id_binding_requires_proven_empty_bypass (test_catalog_publish.TestRulesetReadback.test_build_id_binding_requires_proven_empty_bypass) ... ok
+2026-12-07T19:06:15.4669547Z test_B_requires_two_signatures_and_retries_original_bytes_only (test_local_owner.TestLocalOwner.test_B_requires_two_signatures_and_retries_original_bytes_only) ... ok
+2026-12-07T19:06:15.5597780Z test_compare_and_swap_intervening_live_state_at_final_gate (test_local_owner.TestLocalOwner.test_compare_and_swap_intervening_live_state_at_final_gate) ... ok
+2026-12-07T19:06:15.6858482Z test_exact_A_bootstrap_and_optional_single_signature (test_local_owner.TestLocalOwner.test_exact_A_bootstrap_and_optional_single_signature) ... ok
+2026-12-07T19:06:15.9658823Z test_expired_before_publication_and_after_full_CAS (test_local_owner.TestLocalOwner.test_expired_before_publication_and_after_full_CAS) ... ok
+2026-12-07T19:06:16.0750436Z test_extra_sidecar_and_wrong_signing_key_rejected (test_local_owner.TestLocalOwner.test_extra_sidecar_and_wrong_signing_key_rejected) ... 40E72128967F0000:error:0200008A:rsa routines:RSA_padding_check_PKCS1_type_1:invalid padding:../crypto/rsa/rsa_pk1.c:79:
+2026-12-07T19:06:16.0751890Z 40E72128967F0000:error:02000072:rsa routines:rsa_ossl_public_decrypt:padding check failed:../crypto/rsa/rsa_ossl.c:697:
+2026-12-07T19:06:16.0752555Z 40E72128967F0000:error:1C880004:Provider routines:rsa_verify:RSA lib:../providers/implementations/signature/rsa_sig.c:774:
+2026-12-07T19:06:16.0762103Z ok
+2026-12-07T19:06:16.1549528Z test_key_and_symlink_refused (test_local_owner.TestLocalOwner.test_key_and_symlink_refused) ... ok
+2026-12-07T19:06:16.3956710Z test_live_predecessor_bytes_identity_cannot_change (test_local_owner.TestLocalOwner.test_live_predecessor_bytes_identity_cannot_change) ... ok
+2026-12-07T19:06:16.8191333Z test_rejects_relabel_forged_full_and_forged_sidecar_even_with_valid_signatures (test_local_owner.TestLocalOwner.test_rejects_relabel_forged_full_and_forged_sidecar_even_with_valid_signatures) ... ok
+2026-12-07T19:06:16.8195238Z test_admin_bypass_enabled_denied (test_release_workflow.WorkflowGateTests.test_admin_bypass_enabled_denied) ... ok
+2026-12-07T19:06:16.8199639Z test_check_only_cannot_receive_signing_key_and_requires_explicit_activation (test_release_workflow.WorkflowGateTests.test_check_only_cannot_receive_signing_key_and_requires_explicit_activation) ... ok
+2026-12-07T19:06:16.8200973Z test_exact_policies_and_approval (test_release_workflow.WorkflowGateTests.test_exact_policies_and_approval) ... ok
+2026-12-07T19:06:16.8205960Z test_generic_approval_comment_or_wrong_identity_or_environment_denied (test_release_workflow.WorkflowGateTests.test_generic_approval_comment_or_wrong_identity_or_environment_denied) ... ok
+2026-12-07T19:06:16.8207112Z test_incomplete_effective_branch_protections_denied (test_release_workflow.WorkflowGateTests.test_incomplete_effective_branch_protections_denied) ... ok
+2026-12-07T19:06:16.8208093Z test_installation_permissions_are_catalog_only (test_release_workflow.WorkflowGateTests.test_installation_permissions_are_catalog_only) ... ok
+2026-12-07T19:06:16.8209124Z test_missing_duplicate_or_malformed_public_trust_pins_denied (test_release_workflow.WorkflowGateTests.test_missing_duplicate_or_malformed_public_trust_pins_denied) ... ok
+2026-12-07T19:06:16.8210316Z test_nonreviewed_admin_skip_denied_even_if_ui_toggle_is_not_returned (test_release_workflow.WorkflowGateTests.test_nonreviewed_admin_skip_denied_even_if_ui_toggle_is_not_returned) ... ok
+2026-12-07T19:06:16.8211830Z test_other_repository_branch_event_and_retry_denied (test_release_workflow.WorkflowGateTests.test_other_repository_branch_event_and_retry_denied) ... ok
+2026-12-07T19:06:16.8212804Z test_reviewer_must_not_own_catalog_dispatch_or_retry (test_release_workflow.WorkflowGateTests.test_reviewer_must_not_own_catalog_dispatch_or_retry) ... ok
+2026-12-07T19:06:16.8213754Z test_same_name_tag_is_not_branch_protection (test_release_workflow.WorkflowGateTests.test_same_name_tag_is_not_branch_protection) ... ok
+2026-12-07T19:06:16.8214745Z test_special_tag_and_noncanonical_ordinal_denied (test_release_workflow.WorkflowGateTests.test_special_tag_and_noncanonical_ordinal_denied) ... ok
+2026-12-07T19:06:16.8219274Z test_tuple_digest_changes_on_any_approved_fact_or_execution_pin (test_release_workflow.WorkflowGateTests.test_tuple_digest_changes_on_any_approved_fact_or_execution_pin) ... ok
+2026-12-07T19:06:16.8227848Z test_user_change_log_is_passed_as_single_data_argument (test_release_workflow.WorkflowGateTests.test_user_change_log_is_passed_as_single_data_argument) ... ok
+2026-12-07T19:06:16.8228934Z test_wrong_rule_or_wildcard_denied (test_release_workflow.WorkflowGateTests.test_wrong_rule_or_wildcard_denied) ... ok
+2026-12-07T19:06:16.8229765Z test_empty_or_unavailable_cannot_be_marked_verified (test_setup_plan.TestSetup.test_empty_or_unavailable_cannot_be_marked_verified) ... ok
+2026-12-07T19:06:16.8310455Z test_exact_five_local_templates_and_protected_names (test_setup_plan.TestSetup.test_exact_five_local_templates_and_protected_names) ... ok
+2026-12-07T19:06:16.8311291Z test_reject_owner_as_independent (test_setup_plan.TestSetup.test_reject_owner_as_independent) ... ok
+2026-12-07T19:06:16.8312180Z test_reject_same_publishing_identity (test_setup_plan.TestSetup.test_reject_same_publishing_identity) ... ok
+2026-12-07T19:06:16.8312890Z test_reports_two_protected_review_surfaces (test_setup_plan.TestSetup.test_reports_two_protected_review_surfaces) ... ok
+2026-12-07T19:06:16.8313321Z 
+2026-12-07T19:06:16.8313467Z ----------------------------------------------------------------------
+2026-12-07T19:06:16.8313774Z Ran 52 tests in 6.803s
+2026-12-07T19:06:16.8313901Z 
+2026-12-07T19:06:16.8313974Z OK
+2026-12-07T19:06:16.8314351Z INTERNAL_PUBLISHED sequence=1 pck_sha256=33f548c8278250f372c9526658c6d5eb21087afb96b499e66bdbc5dede8817d3
+2026-12-07T19:06:16.8314845Z METADATA_ONLY tuple/trust/ruleset verified; release bytes not checked
+2026-12-07T19:06:16.8315298Z INTERNAL_CHECK_ONLY exact private attestation/draft/base/roundtrips verified; no publication
+2026-12-07T19:06:16.8315827Z INTERNAL_CHECK_ONLY exact private attestation/draft/base/roundtrips verified; no publication
+2026-12-07T19:06:16.8316376Z INTERNAL_PUBLISHED sequence=1 pck_sha256=33f548c8278250f372c9526658c6d5eb21087afb96b499e66bdbc5dede8817d3
+2026-12-07T19:06:16.8316871Z OWNER_CHECK_ONLY exact immutable build/base/roundtrips verified; no publication
+2026-12-07T19:06:16.8317351Z OWNER_PUBLISHED sequence=1 pck_sha256=33f548c8278250f372c9526658c6d5eb21087afb96b499e66bdbc5dede8817d3
+2026-12-07T19:06:16.8317899Z INTERNAL_PUBLISHED sequence=2 pck_sha256=f3f83930d0123b04dfbea70664cc2a14c9dec87e74e476f6030619581c855ad5
+2026-12-07T19:06:16.8318442Z OWNER_CONFIRMED sequence=2 pck_sha256=f3f83930d0123b04dfbea70664cc2a14c9dec87e74e476f6030619581c855ad5
+2026-12-07T19:06:16.8318989Z INTERNAL_PUBLISHED sequence=3 pck_sha256=99c7d1bbb2a9c912a8d8c5b807d62539271ad0e6997427d786e6a304271695c0
+2026-12-07T19:06:16.8319526Z OWNER_PUBLISHED sequence=3 pck_sha256=99c7d1bbb2a9c912a8d8c5b807d62539271ad0e6997427d786e6a304271695c0
+2026-12-07T19:06:16.8320072Z INTERNAL_PUBLISHED sequence=1 pck_sha256=33f548c8278250f372c9526658c6d5eb21087afb96b499e66bdbc5dede8817d3
+2026-12-07T19:06:16.8320888Z {"expires_at": 1700003600, "full_payload_sha256": "1fe8c487e429ef9f89cbb49d5e704f8e148e33cb4a6870f416a32f4dc716fc0b", "result": "READ_ONLY_PLAN", "sequence": 1, "sidecar_payload_sha256": null, "signatures": 1}
+2026-12-07T19:06:16.8321822Z LOCAL_OWNER_PUBLISHED sequence=1 pck_sha256=33f548c8278250f372c9526658c6d5eb21087afb96b499e66bdbc5dede8817d3
+2026-12-07T19:06:16.8322692Z INTERNAL_PUBLISHED sequence=2 pck_sha256=7a2fc7792d5add2f794397be060652879c3c405510b4092e1dea3b3491886f79
+2026-12-07T19:06:16.8323677Z {"expires_at": 1700003600, "full_payload_sha256": "a9894bd33fe31d1a9c8489a6cd5eed437d3d841fe638f2bcacf2210169f1b0a6", "result": "READ_ONLY_PLAN", "sequence": 2, "sidecar_payload_sha256": "b22064a40e1289ee61f50f3ec5808061b47cfa4ec91858912ff027a9e9fb9e90", "signatures": 2}
+2026-12-07T19:06:16.8324723Z LOCAL_OWNER_CONFIRMED sequence=2 pck_sha256=7a2fc7792d5add2f794397be060652879c3c405510b4092e1dea3b3491886f79
+2026-12-07T19:06:16.8325488Z INTERNAL_PUBLISHED sequence=1 pck_sha256=33f548c8278250f372c9526658c6d5eb21087afb96b499e66bdbc5dede8817d3
+2026-12-07T19:06:16.8326314Z {"expires_at": 1700003600, "full_payload_sha256": "1fe8c487e429ef9f89cbb49d5e704f8e148e33cb4a6870f416a32f4dc716fc0b", "result": "READ_ONLY_PLAN", "sequence": 1, "sidecar_payload_sha256": null, "signatures": 1}
+2026-12-07T19:06:16.8327137Z INTERNAL_PUBLISHED sequence=1 pck_sha256=33f548c8278250f372c9526658c6d5eb21087afb96b499e66bdbc5dede8817d3
+2026-12-07T19:06:16.8327960Z {"expires_at": 1700003600, "full_payload_sha256": "1fe8c487e429ef9f89cbb49d5e704f8e148e33cb4a6870f416a32f4dc716fc0b", "result": "READ_ONLY_PLAN", "sequence": 1, "sidecar_payload_sha256": null, "signatures": 1}
+2026-12-07T19:06:16.8328732Z LOCAL_OWNER_CHECK exact pair verified; sequence=1 no publication
+2026-12-07T19:06:16.8329247Z LOCAL_OWNER_PUBLISHED sequence=1 pck_sha256=33f548c8278250f372c9526658c6d5eb21087afb96b499e66bdbc5dede8817d3
+2026-12-07T19:06:16.8329892Z INTERNAL_PUBLISHED sequence=1 pck_sha256=33f548c8278250f372c9526658c6d5eb21087afb96b499e66bdbc5dede8817d3
+2026-12-07T19:06:16.8330798Z {"expires_at": 1700003600, "full_payload_sha256": "1fe8c487e429ef9f89cbb49d5e704f8e148e33cb4a6870f416a32f4dc716fc0b", "result": "READ_ONLY_PLAN", "sequence": 1, "sidecar_payload_sha256": null, "signatures": 1}
+2026-12-07T19:06:16.8331788Z LOCAL_OWNER_PUBLISHED sequence=1 pck_sha256=33f548c8278250f372c9526658c6d5eb21087afb96b499e66bdbc5dede8817d3
+2026-12-07T19:06:16.8332398Z INTERNAL_PUBLISHED sequence=2 pck_sha256=7a2fc7792d5add2f794397be060652879c3c405510b4092e1dea3b3491886f79
+2026-12-07T19:06:16.8333465Z {"expires_at": 1700003600, "full_payload_sha256": "a9894bd33fe31d1a9c8489a6cd5eed437d3d841fe638f2bcacf2210169f1b0a6", "result": "READ_ONLY_PLAN", "sequence": 2, "sidecar_payload_sha256": "b22064a40e1289ee61f50f3ec5808061b47cfa4ec91858912ff027a9e9fb9e90", "signatures": 2}
+2026-12-07T19:06:16.8334543Z INTERNAL_PUBLISHED sequence=1 pck_sha256=33f548c8278250f372c9526658c6d5eb21087afb96b499e66bdbc5dede8817d3
+2026-12-07T19:06:16.8335359Z {"expires_at": 1700003600, "full_payload_sha256": "1fe8c487e429ef9f89cbb49d5e704f8e148e33cb4a6870f416a32f4dc716fc0b", "result": "READ_ONLY_PLAN", "sequence": 1, "sidecar_payload_sha256": null, "signatures": 1}
+2026-12-07T19:06:16.8336192Z INTERNAL_PUBLISHED sequence=1 pck_sha256=33f548c8278250f372c9526658c6d5eb21087afb96b499e66bdbc5dede8817d3
+2026-12-07T19:06:16.8337021Z {"expires_at": 1700003600, "full_payload_sha256": "b61084dc54b7d65a83bcf47232329405457cc0e61f8935dce03933221fedbd6f", "result": "READ_ONLY_PLAN", "sequence": 1, "sidecar_payload_sha256": null, "signatures": 1}
+2026-12-07T19:06:16.8337772Z INTERNAL_PUBLISHED sequence=1 pck_sha256=33f548c8278250f372c9526658c6d5eb21087afb96b499e66bdbc5dede8817d3
+2026-12-07T19:06:16.8338575Z {"expires_at": 1700003600, "full_payload_sha256": "b61084dc54b7d65a83bcf47232329405457cc0e61f8935dce03933221fedbd6f", "result": "READ_ONLY_PLAN", "sequence": 1, "sidecar_payload_sha256": null, "signatures": 1}
+2026-12-07T19:06:16.8339487Z LOCAL_OWNER_PUBLISHED sequence=1 pck_sha256=33f548c8278250f372c9526658c6d5eb21087afb96b499e66bdbc5dede8817d3
+2026-12-07T19:06:16.8340091Z INTERNAL_PUBLISHED sequence=2 pck_sha256=7a2fc7792d5add2f794397be060652879c3c405510b4092e1dea3b3491886f79
+2026-12-07T19:06:16.8341106Z {"expires_at": 1700003600, "full_payload_sha256": "471a9ac5aa3db2e10a6c508632839782d3e23b600e30724192ab26dbd5eebc2f", "result": "READ_ONLY_PLAN", "sequence": 2, "sidecar_payload_sha256": "b22064a40e1289ee61f50f3ec5808061b47cfa4ec91858912ff027a9e9fb9e90", "signatures": 2}
+2026-12-07T19:06:16.8342424Z INTERNAL_PUBLISHED sequence=1 pck_sha256=33f548c8278250f372c9526658c6d5eb21087afb96b499e66bdbc5dede8817d3
+2026-12-07T19:06:16.8343293Z {"expires_at": 1700003600, "full_payload_sha256": "b61084dc54b7d65a83bcf47232329405457cc0e61f8935dce03933221fedbd6f", "result": "READ_ONLY_PLAN", "sequence": 1, "sidecar_payload_sha256": null, "signatures": 1}
+2026-12-07T19:06:16.8344150Z LOCAL_OWNER_PUBLISHED sequence=1 pck_sha256=33f548c8278250f372c9526658c6d5eb21087afb96b499e66bdbc5dede8817d3
+2026-12-07T19:06:16.8344850Z INTERNAL_PUBLISHED sequence=2 pck_sha256=7a2fc7792d5add2f794397be060652879c3c405510b4092e1dea3b3491886f79
+2026-12-07T19:06:16.8345898Z {"expires_at": 1700003600, "full_payload_sha256": "471a9ac5aa3db2e10a6c508632839782d3e23b600e30724192ab26dbd5eebc2f", "result": "READ_ONLY_PLAN", "sequence": 2, "sidecar_payload_sha256": "b22064a40e1289ee61f50f3ec5808061b47cfa4ec91858912ff027a9e9fb9e90", "signatures": 2}
+2026-12-07T19:06:16.8531052Z Post job cleanup.
+2026-12-07T19:06:16.9148938Z [command]/usr/bin/git version
+2026-12-07T19:06:16.9186849Z git version 2.56.1
+2026-12-07T19:06:16.9214018Z Temporarily overriding HOME='/home/runner/work/_temp/f8eefb49-3309-4974-b35d-e6b3f10d025f' before making global git config changes
+2026-12-07T19:06:16.9214727Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-07T19:06:16.9217960Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/bita-update/bita-update
+2026-12-07T19:06:16.9256719Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-07T19:06:16.9290512Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-07T19:06:16.9526524Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-07T19:06:16.9568448Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-07T19:06:16.9966522Z Cleaning up orphan processes
+2026-12-07T19:06:17.0251330Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

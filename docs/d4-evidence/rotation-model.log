@@ -1,0 +1,17 @@
+----------
+1. WARNING in $WORKSPACE/u1-d0/project/update/android/src/main/java/org/bita/update/UpdateManifest.java (at line 182)
+	static final class IncompatibleUpdate extends IOException {
+	                   ^^^^^^^^^^^^^^^^^^
+The serializable class IncompatibleUpdate does not declare a static final serialVersionUID field of type long
+----------
+1 problem (1 warning)
+PASS old Owner pending advanced durable floor
+PASS new key cannot parse old staged envelope
+PASS recovery APK can boot embedded baseline, not a prior-key trial
+PASS baseline does not lower previous recorded high-water
+PASS naive key swap leaves old pending that blocks a new valid stage
+PASS old B ACK succeeds
+PASS old accepted PCK no longer selected under new pin
+PASS old Owner receipt rejected under rotated pin
+PASS after clean rotation journal, fresh compatible C claims above the retained floor
+BITA_D4_ROTATION_MODEL 9/9 (exact store code; no real phone/key change)

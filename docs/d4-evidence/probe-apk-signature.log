@@ -1,0 +1,20 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=BITA Synthetic D4 Diagnostic Installer
+Signer #1 certificate SHA-256 digest: 92c5c7a2e37852c20995af9e6217e19c2793c0e941b9ead9388e14f318c8e5e6
+Signer #1 certificate SHA-1 digest: 3476a4dd77fa5b6bb92eb5b62e88c92226fbe473
+Signer #1 certificate MD5 digest: 64ae76659533b90b2cf717516fd8adde
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: cb1f07d9460c77ed43f5259c73132b4da4bbb651e57597f6266cc2d43248f742
+Signer #1 public key SHA-1 digest: 884dbfd96d1886503b64952cf3ef2f85071e99b9
+Signer #1 public key MD5 digest: 5c67438d8a7f32e630696f874641c37d
+package: org.bita.d4.keystoreprobe
+uses-permission: name='android.permission.USE_BIOMETRIC'
+1a4d03b976b61b197c908eb77ed5da397a2d9cfa28e61082cf34f5467c9ce229  bita-d4-hardware-probe.apk

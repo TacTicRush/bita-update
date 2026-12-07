@@ -1,0 +1,18 @@
+----------
+1. WARNING in $WORKSPACE/u1-d0/legacy/UpdateManifest.java (at line 141)
+	static final class IncompatibleUpdate extends IOException {
+	                   ^^^^^^^^^^^^^^^^^^
+The serializable class IncompatibleUpdate does not declare a static final serialVersionUID field of type long
+----------
+1 problem (1 warning)
+PASS RSA-3072 DER + PKCS#1 v1.5 / SHA-256 validates full PCK and Unicode notes
+PASS same RSA contract accepts separate Owner sidecar
+PASS full signature cannot authenticate a sidecar
+PASS changed whitespace invalidates signature
+PASS changed changelog invalidates signature
+PASS Internal key cannot authorize Owner
+PASS RSA-2048 is rejected by existing launcher's trust gate
+PASS replacement key is not trusted by current launcher
+PASS old key is not trusted after replacement in trust config
+PASS new key works only after launcher trusts it
+BITA_D4_JCA_WIRE 10/10 (ephemeral software keys; no Android runtime or hardware result)
