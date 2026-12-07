@@ -1,0 +1,173 @@
+name: BITA catalog release
+run-name: BITA ${{ inputs.channel }} • ${{ inputs.approved_tag }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: Channel (Internal freezes a draft; Owner promotes frozen Internal bytes)
+        required: true
+        type: choice
+        options: [internal, owner]
+      approved_tag:
+        description: Exact catalog release tag
+        required: true
+        type: string
+      approved_source_sha:
+        description: Exact attested source SHA (40 lower-case hex)
+        required: true
+        type: string
+      approved_pck_sha256:
+        description: Exact attested PCK SHA-256 (64 lower-case hex)
+        required: true
+        type: string
+      approved_attestation_sha256:
+        description: Exact SHA-256 of build.attestation.json (64 lower-case hex)
+        required: true
+        type: string
+      sequence:
+        description: Exact approved sequence
+        required: true
+        type: string
+      version:
+        description: Exact approved version
+        required: true
+        type: string
+      min_launcher:
+        description: Exact approved minimum launcher versionCode
+        required: true
+        type: string
+      changelog:
+        description: Exact approved changelog from build / Internal receipt
+        required: true
+        type: string
+      register_embedded_baseline:
+        description: Initial Internal A only; matches the private attestation
+        required: true
+        default: false
+        type: boolean
+
+# Both channels serialize their catalog CAS operations; do not cancel a publisher mid-commit.
+concurrency:
+  group: bita-release-catalog-production
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  actions: read
+
+env:
+  REL_CHANNEL: ${{ inputs.channel }}
+  REL_TAG: ${{ inputs.approved_tag }}
+  REL_SOURCE_SHA: ${{ inputs.approved_source_sha }}
+  REL_PCK_SHA256: ${{ inputs.approved_pck_sha256 }}
+  REL_ATTESTATION_SHA256: ${{ inputs.approved_attestation_sha256 }}
+  REL_SEQUENCE: ${{ inputs.sequence }}
+  REL_VERSION: ${{ inputs.version }}
+  REL_MIN_LAUNCHER: ${{ inputs.min_launcher }}
+  REL_CHANGELOG: ${{ inputs.changelog }}
+  REL_REGISTER_EMBEDDED: ${{ inputs.register_embedded_baseline }}
+  BITA_RELEASE_TOOLS_SHA: ${{ vars.BITA_RELEASE_TOOLS_SHA }}
+  BITA_RELEASE_REVIEWER_ID: ${{ vars.BITA_RELEASE_REVIEWER_ID }}
+  BITA_IMMUTABLE_RELEASES_APPROVED: ${{ vars.BITA_IMMUTABLE_RELEASES_APPROVED }}
+  BITA_INTERNAL_APP_CLIENT_ID: ${{ vars.BITA_INTERNAL_APP_CLIENT_ID }}
+  BITA_OWNER_APP_CLIENT_ID: ${{ vars.BITA_OWNER_APP_CLIENT_ID }}
+  BITA_BUILD_ATTESTATION_PUBLIC_DER_B64: ${{ vars.BITA_BUILD_ATTESTATION_PUBLIC_DER_B64 }}
+  BITA_INTERNAL_PUBLIC_DER_B64: ${{ vars.BITA_INTERNAL_PUBLIC_DER_B64 }}
+  BITA_OWNER_PUBLIC_DER_B64: ${{ vars.BITA_OWNER_PUBLIC_DER_B64 }}
+  BITA_ANDROID_CERT_SHA256: ${{ vars.BITA_ANDROID_CERT_SHA256 }}
+
+jobs:
+  policy:
+    if: github.repository == 'TacTicRush/bita-update' && github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && github.ref_protected && github.run_attempt == '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Require an explicitly pinned tools commit
+        shell: bash
+        run: |
+          [[ "$BITA_RELEASE_TOOLS_SHA" =~ ^[0-9a-f]{40}$ ]]
+      - name: Checkout the vetted catalog tools only
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: TacTicRush/bita-update
+          ref: ${{ env.BITA_RELEASE_TOOLS_SHA }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check release protections and print the independent review challenge
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          test "$(git rev-parse HEAD)" = "$BITA_RELEASE_TOOLS_SHA"
+          git merge-base --is-ancestor "$BITA_RELEASE_TOOLS_SHA" "$GITHUB_SHA"
+          git diff --exit-code "$BITA_RELEASE_TOOLS_SHA" "$GITHUB_SHA" -- .github/workflows/catalog-release.yml
+          python3 tools/release_workflow/gate.py preflight
+
+  publish:
+    needs: policy
+    if: github.repository == 'TacTicRush/bita-update' && github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && github.ref_protected && github.run_attempt == '1' && (inputs.channel == 'internal' || inputs.channel == 'owner')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    environment: ${{ inputs.channel == 'internal' && 'bita-internal' || 'bita-owner' }}
+    steps:
+      - name: Require an explicitly pinned tools commit
+        shell: bash
+        run: |
+          [[ "$BITA_RELEASE_TOOLS_SHA" =~ ^[0-9a-f]{40}$ ]]
+      - name: Checkout the vetted catalog tools only
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: TacTicRush/bita-update
+          ref: ${{ env.BITA_RELEASE_TOOLS_SHA }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify the actual independent approval before touching publisher credentials
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          test "$(git rev-parse HEAD)" = "$BITA_RELEASE_TOOLS_SHA"
+          git merge-base --is-ancestor "$BITA_RELEASE_TOOLS_SHA" "$GITHUB_SHA"
+          git diff --exit-code "$BITA_RELEASE_TOOLS_SHA" "$GITHUB_SHA" -- .github/workflows/catalog-release.yml
+          python3 tools/release_workflow/gate.py verify-approval
+      - name: Confirm this channel was armed by its protected environment operator
+        env:
+          BITA_RELEASE_ENABLED: ${{ vars.BITA_RELEASE_ENABLED }}
+        shell: bash
+        run: test "$BITA_RELEASE_ENABLED" = true
+      - name: Set up exact verification tools without publisher credentials
+        shell: bash
+        run: |
+          bash tools/release_workflow/xdelta.sh "$RUNNER_TEMP/bita-xdelta"
+          bash tools/release_workflow/apksigner.sh
+      - name: Mint a short-lived token for only this catalog and channel
+        id: publisher-app
+        uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
+        with:
+          client-id: ${{ inputs.channel == 'internal' && env.BITA_INTERNAL_APP_CLIENT_ID || env.BITA_OWNER_APP_CLIENT_ID }}
+          private-key: ${{ secrets.BITA_CATALOG_APP_PRIVATE_KEY }}
+          owner: TacTicRush
+          repositories: bita-update
+          permission-contents: write
+          skip-token-revoke: false
+      - name: Assert the minted installation token covers only this catalog
+        env:
+          GH_TOKEN: ${{ steps.publisher-app.outputs.token }}
+        shell: bash
+        run: python3 tools/release_workflow/gate.py verify-app-scope
+      - name: Verify the actual signed bytes and catalog state without signing or writing
+        env:
+          # API access to a draft requires push access. The adapter's --check-only path
+          # performs only authenticated reads, and this step does not receive a manifest key.
+          GH_TOKEN: ${{ steps.publisher-app.outputs.token }}
+          BITA_RELEASE_ENABLED: ${{ vars.BITA_RELEASE_ENABLED }}
+        shell: bash
+        run: python3 tools/release_workflow/gate.py invoke --check-only
+      - name: Publish exactly the verified tuple
+        env:
+          GH_TOKEN: ${{ steps.publisher-app.outputs.token }}
+          BITA_MANIFEST_KEY_PEM: ${{ secrets.BITA_MANIFEST_KEY_PEM }}
+          BITA_RELEASE_ENABLED: ${{ vars.BITA_RELEASE_ENABLED }}
+        shell: bash
+        run: python3 tools/release_workflow/gate.py invoke
